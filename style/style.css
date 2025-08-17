@@ -17,8 +17,14 @@ a{
 body{
     font-family: 'Rubick';
     font-weight: 400;
+    font-size: 18px;
+  margin: 0;
+  padding: 0;
 }
-
+img{
+    max-width: 100%;
+  height: auto;
+}
 .container{
     max-width: 1140px;
     width: 100%;
